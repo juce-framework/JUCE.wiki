@@ -1,7 +1,7 @@
 Welcome to JUCE!
 
 All information and discussion of JUCE should happen on the JUCE website:
-[www.rawmaterialsoftware.com](http://www.rawmaterialsoftware.com)
+[www.juce.com](http://www.juce.com)
 
 Please **DO NOT SEND ANY PULL REQUESTS** via github!! I do NOT merge any 3rd-party changes directly into the repository without editing/testing them first, so will NOT accept pull requests!
 
